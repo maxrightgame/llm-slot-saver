@@ -1,0 +1,3 @@
+- insert:
+    - id: llm-slot-saver
+      name: '@local/llm-slot-saver'
